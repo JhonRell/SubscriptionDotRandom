@@ -1,0 +1,15 @@
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\bin\Debug\net10.0\SubscriptionDotRandom.exe
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\bin\Debug\net10.0\SubscriptionDotRandom.deps.json
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\bin\Debug\net10.0\SubscriptionDotRandom.runtimeconfig.json
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\bin\Debug\net10.0\SubscriptionDotRandom.dll
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\bin\Debug\net10.0\SubscriptionDotRandom.pdb
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.AssemblyInfoInputs.cache
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.AssemblyInfo.cs
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.csproj.CoreCompileInputs.cache
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.sourcelink.json
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.dll
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\refint\SubscriptionDotRandom.dll
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.pdb
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\SubscriptionDotRandom.genruntimeconfig.cache
+C:\Users\jhonr\OneDrive\Desktop\Mtraining\SubsciptionDotRandom\SubscriptionDotRandom\obj\Debug\net10.0\ref\SubscriptionDotRandom.dll
